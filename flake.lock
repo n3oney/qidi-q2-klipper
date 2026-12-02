@@ -3,11 +3,11 @@
     "happy-hare": {
       "flake": false,
       "locked": {
-        "lastModified": 1795678778,
+        "lastModified": 1796123760,
         "narHash": "sha256-FsYbGKtFMl6ouup9cDYQ9FrSmTB0WQORuemHIrKXmok=",
         "owner": "moggieuk",
         "repo": "Happy-Hare",
-        "rev": "bdfecea507d2667d5a7b7e9d367ca386e8787075",
+        "rev": "8ca59877131cca1ff9be1c3d36676241ff629784",
         "type": "github"
       },
       "original": {
